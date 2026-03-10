@@ -10,7 +10,8 @@ function Counter() {
         Count is {count} 
       </button>
       <h1>This program is written by me "mokshitha"</h1>
-      </div>
+      <p> This is a simple counter component</p>
+      </div>.
     </>
   )
 }
